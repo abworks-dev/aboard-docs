@@ -2,7 +2,7 @@
 
 ## Quickstart
 
-- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md): Open a workspace and find a document in Workbench.
+- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md): Open a workspace, save your first text record, and read it back.
 
 ## Components
 
@@ -11,6 +11,7 @@
 ## Others
 
 - [Message](https://abworks-dev.github.io/aboard-docs/components/message.md): Render Markdown from an assistant message in Workbench.
+- [Troubleshooting](https://abworks-dev.github.io/aboard-docs/troubleshooting.md): Find a missing workspace, check write access, or look up an unknown save result.
 
 ## Languages
 

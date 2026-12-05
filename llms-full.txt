@@ -6,15 +6,30 @@ url: https://abworks-dev.github.io/aboard-docs/quickstart.md
 
 # Quickstart
 
-To follow this guide, use an Aboard installation or a self-hosted Workbench address provided by your administrator, and an account with access to a workspace.
+Start with a workspace where you can write text and a **当前文本** (Current text) link for your Workbench instance. Its path is `/app/records` on the Workbench address. The current release opens this view through existing text links. The sidebar and command palette no longer list it. The steps below use the Chinese labels shown in Workbench.
 
-1. Open Workbench from the Aboard launcher or go to your deployment’s Workbench address. Sign in if prompted.
-2. Open the workspace list and select an accessible workspace. If it is closed, use **Open workspace** to continue.
-3. Find a document in the workspace and open it. If the account has editing access, review the preview before confirming a change.
+## Open a workspace
 
-If your workspace is missing, check that you opened the intended deployment and signed in with the account that has access. If the workspace opens but a document is unavailable, check the document’s access separately.
+- **Local installation.** Select **打开工作台** in the Aboard launcher and sign in if prompted. Use the workspace switcher in the sidebar to select your workspace. Follow the prompt if you see **打开并进入** or **进入工作区**. From the workspace management page, you can also select **读取工作区列表**, choose a workspace, and follow the prompts to open it.
+- **Self-hosted web.** Open the Workbench address supplied by your administrator and sign in. Use **选择工作区** at the top of the sidebar to switch to an accessible, already-open workspace.
 
-The component guide shows the [Dialog](https://abworks-dev.github.io/aboard-docs/components/dialog.md) used for local interaction and an example [Message](https://abworks-dev.github.io/aboard-docs/components/message.md).
+## Preview and confirm the save
+
+1. Return to **当前文本**. If you opened workspace management from the text page, use the browser’s Back button to return to that page. Select **新建文本草稿** to create a draft.
+2. Enter `First save` in **文本标题** and `This sample text verifies saving and reopening.` in **文本正文**.
+3. Select **获取真实保存预览**. Check the title and the proposed text under **真实候选与差异**. If you edit the draft again, request a fresh preview.
+4. Select **明确确认此预览并保存** once and wait for **保存已确认**. If Workbench reports an unknown result, [look up the original save](https://abworks-dev.github.io/aboard-docs/troubleshooting.md#save-result-unknown).
+
+![Save preview in a sample workspace showing before and after text and the confirmation button](./screenshots/first-save-preview.png)
+
+## Read the saved record
+
+1. Select **正式复读保存结果与列表**. Check that the readback agrees with the saved content, version, and operation.
+2. The next time you open Workbench, return to **当前文本** in the same workspace. Select **读取文本列表**, open **First save**, and check the content and version under **正式文本**. Use **下一页文本** if the list has more pages.
+
+![The saved sample record after reopening, showing its title, current version, and text](./screenshots/first-save-readback.png)
+
+See [Troubleshooting](https://abworks-dev.github.io/aboard-docs/troubleshooting.md) if the workspace is missing or your account can only read records.
 
 
 
@@ -85,9 +100,37 @@ url: https://abworks-dev.github.io/aboard-docs/index.md
 
 Aboard is a local-first, self-hostable AI workbench for organizing work into long-lived workspaces. Use a workspace to keep related documents, tools, and runs together.
 
-- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md) walks through opening a workspace and finding its documents.
+- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md) covers opening a workspace, saving your first text record, and reopening it.
+- [Troubleshooting](https://abworks-dev.github.io/aboard-docs/troubleshooting.md) covers missing workspaces, write access, and unknown save results.
 - [Dialog](https://abworks-dev.github.io/aboard-docs/components/dialog.md) and [Message](https://abworks-dev.github.io/aboard-docs/components/message.md) show the components used in Workbench.
 - [Agent index](./llms.txt) links to Markdown versions of the guides and examples.
 
 [Third-party notices](./licenses/NOTICE.txt)
+
+
+---
+url: https://abworks-dev.github.io/aboard-docs/troubleshooting.md
+---
+
+> For AI agents: the complete documentation index is available at https://abworks-dev.github.io/aboard-docs/llms.txt, the full documentation bundle is available at https://abworks-dev.github.io/aboard-docs/llms-full.txt.
+
+# Troubleshooting
+
+## Workspace missing
+
+Check the Workbench address and the signed-in account. On a local installation, reload the workspace list in **工作区** and check for another page. On self-hosted web, use **选择工作区** in the sidebar to check which workspaces you can enter. If the workspace is still missing, ask the administrator to check that it is open and that your account has access.
+
+## You can read text but cannot create or save it
+
+Ask the administrator to check that your account can write text in this workspace. Once the permission is granted, reload the workspace state and follow the [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md) to request a preview and save.
+
+## Save result unknown
+
+Keep the current tab open. Use **原操作线索与调查** to look up the save you already submitted.
+
+- **Local installation.** Select **读取原操作线索** to load operation references. Find the reference for this save and select **调查原线索**.
+- **Self-hosted web.** In the tab that submitted the save, select **查询原保存操作**. This reference stays in the current page and may be lost if you refresh or close the tab.
+
+If the lookup confirms the save, reopen the record from **当前文本** and check its content and version. If the result stays unknown, share the visible operation ID and time with your administrator. Keep the original reference and wait for the result before submitting the same save again.
+
 

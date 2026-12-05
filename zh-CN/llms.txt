@@ -2,7 +2,7 @@
 
 ## 快速开始
 
-- [快速开始](https://abworks-dev.github.io/aboard-docs/zh-CN/quickstart.md): 打开工作区，在 Workbench 中找到文档。
+- [快速开始](https://abworks-dev.github.io/aboard-docs/zh-CN/quickstart.md): 从打开工作区到确认并复读第一次文本保存。
 
 ## 组件
 
@@ -11,3 +11,4 @@
 ## Others
 
 - [Message 消息](https://abworks-dev.github.io/aboard-docs/zh-CN/components/message.md): 在 Workbench 组件中渲染助手消息的 Markdown。
+- [排障](https://abworks-dev.github.io/aboard-docs/zh-CN/troubleshooting.md): 处理工作区不可见、只读以及保存结果未知。
