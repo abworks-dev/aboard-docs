@@ -1,0 +1,13 @@
+# Aboard
+
+## 快速开始
+
+- [快速开始](https://abworks-dev.github.io/aboard-docs/zh-CN/quickstart.md): 打开工作区，在 Workbench 中找到文档。
+
+## 组件
+
+- [Dialog 对话框](https://abworks-dev.github.io/aboard-docs/zh-CN/components/dialog.md): 预览模态对话框并复制当前 JSX。
+
+## Others
+
+- [Message 消息](https://abworks-dev.github.io/aboard-docs/zh-CN/components/message.md): 在 Workbench 组件中渲染助手消息的 Markdown。

@@ -1,0 +1,17 @@
+# Aboard
+
+## Quickstart
+
+- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md): Open a workspace and find a document in Workbench.
+
+## Components
+
+- [Dialog](https://abworks-dev.github.io/aboard-docs/components/dialog.md): Preview a modal dialog and copy its current JSX.
+
+## Others
+
+- [Message](https://abworks-dev.github.io/aboard-docs/components/message.md): Render Markdown from an assistant message in Workbench.
+
+## Languages
+
+- [简体中文文档索引](./zh-CN/llms.txt)

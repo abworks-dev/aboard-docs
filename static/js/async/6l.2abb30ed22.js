@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunk_aboard_docs=self.rspackChunk_aboard_docs||[]).push([["6l"],{QO(r,s,a){var e=a.r("wN");a.r("EU"),a.d(s,{createTreemapServices:()=>e.d})}}]);

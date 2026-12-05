@@ -1,0 +1,93 @@
+---
+url: https://abworks-dev.github.io/aboard-docs/quickstart.md
+---
+
+> For AI agents: the complete documentation index is available at https://abworks-dev.github.io/aboard-docs/llms.txt, the full documentation bundle is available at https://abworks-dev.github.io/aboard-docs/llms-full.txt.
+
+# Quickstart
+
+To follow this guide, use an Aboard installation or a self-hosted Workbench address provided by your administrator, and an account with access to a workspace.
+
+1. Open Workbench from the Aboard launcher or go to your deployment’s Workbench address. Sign in if prompted.
+2. Open the workspace list and select an accessible workspace. If it is closed, use **Open workspace** to continue.
+3. Find a document in the workspace and open it. If the account has editing access, review the preview before confirming a change.
+
+If your workspace is missing, check that you opened the intended deployment and signed in with the account that has access. If the workspace opens but a document is unavailable, check the document’s access separately.
+
+The component guide shows the [Dialog](https://abworks-dev.github.io/aboard-docs/components/dialog.md) used for local interaction and an example [Message](https://abworks-dev.github.io/aboard-docs/components/message.md).
+
+
+
+---
+url: https://abworks-dev.github.io/aboard-docs/components/dialog.md
+---
+
+> For AI agents: the complete documentation index is available at https://abworks-dev.github.io/aboard-docs/llms.txt, the full documentation bundle is available at https://abworks-dev.github.io/aboard-docs/llms-full.txt.
+
+# Dialog
+
+Use a dialog when a short task needs the reader’s full attention. Give it a title, describe the decision, and keep a clear way to dismiss it. Press Escape to close this example and return focus to its trigger.
+
+
+````
+import { Button } from '@aboard/ui/core/button';
+import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@aboard/ui/core/dialog';
+
+export function Example() {
+  return (
+    <Dialog>
+      <DialogTrigger render={<Button />}>Open preview</DialogTrigger>
+      <DialogContent showCloseButton={false} closeLabel="Close">
+        <DialogTitle>Review changes</DialogTitle>
+        <DialogDescription>Confirm the details before applying changes.</DialogDescription>
+      </DialogContent>
+    </Dialog>
+  );
+}
+````
+
+`showCloseButton` adds a close control. Set `closeLabel` to a name appropriate for the page’s language.
+
+
+
+---
+url: https://abworks-dev.github.io/aboard-docs/components/message.md
+---
+
+> For AI agents: the complete documentation index is available at https://abworks-dev.github.io/aboard-docs/llms.txt, the full documentation bundle is available at https://abworks-dev.github.io/aboard-docs/llms-full.txt.
+
+# Message
+
+Pass a message with a role and an array of parts. This example renders a synthetic assistant message with a text part containing Markdown. The component displays the supplied content locally.
+
+
+````
+import { Message } from '@aboard/ai-ui/message';
+
+export function Example() {
+  return <Message message={{
+    id: 'docs-preview',
+    role: 'assistant',
+    parts: [{ type: 'text', text: "**Workspace ready.** Open a document to begin." }],
+  }} />;
+}
+````
+
+
+
+---
+url: https://abworks-dev.github.io/aboard-docs/index.md
+---
+
+> For AI agents: the complete documentation index is available at https://abworks-dev.github.io/aboard-docs/llms.txt, the full documentation bundle is available at https://abworks-dev.github.io/aboard-docs/llms-full.txt.
+
+# Aboard documentation
+
+Aboard is a local-first, self-hostable AI workbench for organizing work into long-lived workspaces. Use a workspace to keep related documents, tools, and runs together.
+
+- [Quickstart](https://abworks-dev.github.io/aboard-docs/quickstart.md) walks through opening a workspace and finding its documents.
+- [Dialog](https://abworks-dev.github.io/aboard-docs/components/dialog.md) and [Message](https://abworks-dev.github.io/aboard-docs/components/message.md) show the components used in Workbench.
+- [Agent index](./llms.txt) links to Markdown versions of the guides and examples.
+
+[Third-party notices](./licenses/NOTICE.txt)
+

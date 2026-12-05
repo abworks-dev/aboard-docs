@@ -1,0 +1,14 @@
+Aboard documentation site third-party notices
+
+The interactive examples use Aboard adaptations of shadcn/ui, shadcn-admin,
+ReUI Nova, and AI Elements. The corresponding license texts are in this directory.
+
+AI Elements — Copyright 2023 Vercel, Inc. and Copyright (c) 2025 Vercel
+Source: https://github.com/vercel/ai-elements
+Revision: 6a9d5b1822ffb10bba4bd97175f01edd7d8651cd
+License: Apache-2.0 (ai-elements.LICENSE.txt)
+Aboard adapted the presentation components to Base UI primitives, semantic tokens,
+presentation-only message types, and caller-owned callbacks.
+
+The message example also ships KaTeX font assets (katex.LICENSE.txt).
+The JavaScript bundle notices are next to their corresponding bundles in /static/.

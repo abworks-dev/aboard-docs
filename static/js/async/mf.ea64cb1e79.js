@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunk_aboard_docs=self.rspackChunk_aboard_docs||[]).push([["mf"],{UH(r,s,c){var e=c.r("my");c.r("EU"),c.d(s,{createArchitectureServices:()=>e.S})}}]);
